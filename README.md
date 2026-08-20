@@ -1,23 +1,40 @@
 <div align="center">
 
-# Hi, I'm TJ Prohammer 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f6a5f,100:2ea44f&height=200&section=header&text=TJ%20Prohammer&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cloud%20%2F%20DevOps%20Engineer%20%E2%80%A2%20Nature%20Photographer&descAlignY=58&descSize=20" alt="header" width="100%"/>
 
-### Nature photographer turned Cloud/DevOps engineer — I build and automate infrastructure, and occasionally chase sunsets 📸
+<a href="https://www.tjprohammer.us">
+  <img src="https://img.shields.io/badge/Website-tjprohammer.us-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+</a>
+<a href="https://www.linkedin.com/in/tj-prohammer-2642844b/">
+  <img src="https://img.shields.io/badge/LinkedIn-TJ%20Prohammer-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://www.instagram.com/tjprohammer/">
+  <img src="https://img.shields.io/badge/Instagram-%40tjprohammer-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+<a href="https://photo.tjprohammer.us/">
+  <img src="https://img.shields.io/badge/Photography-photo.tjprohammer.us-orange?style=for-the-badge&logo=googlephotos&logoColor=white" alt="Photography" />
+</a>
+<a href="mailto:tj@tjprohammer.us">
+  <img src="https://img.shields.io/badge/Email-tj%40tjprohammer.us-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
-[![Website](https://img.shields.io/badge/website-tjprohammer.us-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.tjprohammer.us)
-[![GitHub followers](https://img.shields.io/github/followers/tjprohammer?style=for-the-badge&color=blue&label=Followers)](https://github.com/tjprohammer?tab=followers)
+<br/>
+
+[![GitHub followers](https://img.shields.io/github/followers/tjprohammer?style=social)](https://github.com/tjprohammer?tab=followers)
+![Profile views](https://komarev.com/ghpvc/?username=tjprohammer&color=2ea44f&style=flat&label=Profile+views)
 
 </div>
 
----
+<br/>
 
 ### 🚀 About Me
 
 - 🔭 Currently building **[tjprohammer/portfolio](https://github.com/tjprohammer/portfolio)** — my personal site & project hub
 - 🌱 Deepening my skills in **Kubernetes, Terraform, and AWS**
 - 🛠️ Comfortable across the stack: **Go, TypeScript, Python, Terraform, AWS**
+- 📸 12+ years behind the camera as a nature/landscape photographer — see [photo.tjprohammer.us](https://photo.tjprohammer.us/)
 - 📍 Based in Surprise, AZ
-- 📫 Reach me via my site: [tjprohammer.us](https://www.tjprohammer.us)
+- 📫 Reach me via my site: [tjprohammer.us](https://www.tjprohammer.us) or [tj@tjprohammer.us](mailto:tj@tjprohammer.us)
 
 <br/>
 
@@ -72,5 +89,7 @@
 <div align="center">
 
 _This README's stats and activity feed update automatically via GitHub Actions._
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2ea44f,100:0f6a5f&height=100&section=footer" alt="footer" width="100%"/>
 
 </div>
